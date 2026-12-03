@@ -71,7 +71,7 @@ I specialize in transforming designs into functional, high-performance code. My 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dsx7&theme=vision-friendly-dark&show_icons=true&hide_border=true&layout=compact" alt="Language" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bayijid&theme=vision-friendly-dark&show_icons=true&hide_border=true&layout=compact" alt="Language" />
 </div>
 
 ---
